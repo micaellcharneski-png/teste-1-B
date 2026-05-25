@@ -1,0 +1,11 @@
+body{
+    background-color: rgb(228, 168, 177);
+}
+ header{
+    background-color: rgb(235, 91, 168);
+    color: rgb(139, 11, 79);
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+ }
